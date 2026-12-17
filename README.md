@@ -14,8 +14,8 @@ No Electron. No invasive telemetry. Engineered for instant startup, minimal RAM 
 ```bash
 brew install --cask hakootunix/inelcode/inelcode
 ```
-* **Direct Download:** [InelCode v1.0.0-beta (.dmg — 9.1 MB)](https://github.com/hakootunix/inel-code-releases/releases/download/v1.0.0-beta/InelCode-1.0.0-arm64.dmg)
-* **SHA-256:** `43d28898769397229b57b547a2bb69b700ec42fefec3f14397da9caddef8ba7c`
+* **Direct Download:** [InelCode v1.0.0 (.dmg — 9.1 MB)](https://github.com/hakootunix/inel-code-releases/releases/download/v1.0.0/InelCode-1.0.0-arm64.dmg)
+* **SHA-256:** `8fe0b7bdd9016cd49b6244758689185b3e6f9ccc375372a5f4e3bda0cdb5172a`
 
 ---
 
@@ -23,19 +23,19 @@ brew install --cask hakootunix/inelcode/inelcode
 
 ### 1. Zero-Config Welcome Screen & Silent AI Discovery
 *Tela Inicial Zero-Config & Descoberta Silenciosa de IA*
-[![Welcome Screen](./interface.png)](https://github.com/hakootunix/inel-code-releases/releases/download/v1.0.0-beta/InelCode-1.0.0-arm64.dmg)
+[![Welcome Screen](./interface.png)](https://github.com/hakootunix/inel-code-releases/releases/download/v1.0.0/InelCode-1.0.0-arm64.dmg)
 
 ### 2. Universal Semantic Hover + Live Preview
 *Busca Semântica Universal no Hover + Preview Ao Vivo*
-[![Semantic Hover & Live Preview](./busca.png)](https://github.com/hakootunix/inel-code-releases/releases/download/v1.0.0-beta/InelCode-1.0.0-arm64.dmg)
+[![Semantic Hover & Live Preview](./busca.png)](https://github.com/hakootunix/inel-code-releases/releases/download/v1.0.0/InelCode-1.0.0-arm64.dmg)
 
 ### 3. Integrated AI Agent & Multi-Language Editing
 *Agente de IA Integrado & Edição Multi-Linguagem*
-[![AI Agent & Multi-Language](./linguagem.png)](https://github.com/hakootunix/inel-code-releases/releases/download/v1.0.0-beta/InelCode-1.0.0-arm64.dmg)
+[![AI Agent & Multi-Language](./linguagem.png)](https://github.com/hakootunix/inel-code-releases/releases/download/v1.0.0/InelCode-1.0.0-arm64.dmg)
 
 ### 4. Drag & Drop Visual Designer for TOTVS Protheus + SmartClient
 *Designer Visual Drag & Drop TOTVS Protheus + SmartClient*
-[![Protheus Visual Designer](./visual.png)](https://github.com/hakootunix/inel-code-releases/releases/download/v1.0.0-beta/InelCode-1.0.0-arm64.dmg)
+[![Protheus Visual Designer](./visual.png)](https://github.com/hakootunix/inel-code-releases/releases/download/v1.0.0/InelCode-1.0.0-arm64.dmg)
 
 ---
 
@@ -66,7 +66,7 @@ brew install --cask hakootunix/inelcode/inelcode
 
 ## 📦 Manual Installation (Beta)
 
-1. Download **`InelCode-1.0.0-arm64.dmg`** from [Direct Download](https://github.com/hakootunix/inel-code-releases/releases/download/v1.0.0-beta/InelCode-1.0.0-arm64.dmg).
+1. Download **`InelCode-1.0.0-arm64.dmg`** from [Direct Download](https://github.com/hakootunix/inel-code-releases/releases/download/v1.0.0/InelCode-1.0.0-arm64.dmg).
 2. Open the `.dmg` and drag **InelCode** to your **Applications** folder.
 3. Since this evaluation build uses ad-hoc code signing, run the following command in **Terminal** before first launch:
    ```bash
@@ -85,7 +85,7 @@ Sem Electron. Sem telemetria invasiva. Projetado para abrir instantaneamente, co
 ```bash
 brew install --cask hakootunix/inelcode/inelcode
 ```
-* **Download Direto:** [InelCode v1.0.0-beta (.dmg — 9.1 MB)](https://github.com/hakootunix/inel-code-releases/releases/download/v1.0.0-beta/InelCode-1.0.0-arm64.dmg)
+* **Download Direto:** [InelCode v1.0.0 (.dmg — 9.1 MB)](https://github.com/hakootunix/inel-code-releases/releases/download/v1.0.0/InelCode-1.0.0-arm64.dmg)
 
 ### ✨ Principais Diferenciais
 
@@ -96,7 +96,7 @@ brew install --cask hakootunix/inelcode/inelcode
 * **🚀 Suítes Nativas Integradas:** **Python & PHP 8.5 Pro** (inspetor visual de variáveis + preview ao vivo), **TOTVS Protheus (ADVPL/TLPP)** (Designer Visual Drag & Drop + SmartClient Preview) e **Lua 5.4** embarcada.
 
 ### 📦 Instalação Manual (Beta)
-1. Baixe o **`InelCode-1.0.0-arm64.dmg`** pelo [Link Direto](https://github.com/hakootunix/inel-code-releases/releases/download/v1.0.0-beta/InelCode-1.0.0-arm64.dmg) e arraste o **InelCode** para **Applications**.
+1. Baixe o **`InelCode-1.0.0-arm64.dmg`** pelo [Link Direto](https://github.com/hakootunix/inel-code-releases/releases/download/v1.0.0/InelCode-1.0.0-arm64.dmg) e arraste o **InelCode** para **Applications**.
 2. Execute no Terminal antes de abrir pela primeira vez:
    ```bash
    xattr -cr /Applications/InelCode.app
